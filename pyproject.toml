@@ -21,7 +21,7 @@ classifiers = [
 ]
 dependencies = [
   "catboost>=1.1",
-  "click>=8.4.1",
+  "click>=8.5.1",
   "fastparquet>=2026.5.0",
   "gcsfs>=2026.10.2",
   "google-auth>=2.62.0", # needed by w&b in runpod
