@@ -39,7 +39,7 @@ dependencies = [
   "seaborn>=0.13.2",
   "torch>=2.0.0",
   "tqdm>=4.70.2",
-  "typer>=0.26.7",
+  "typer>=0.29.1",
   "wandb>=0.13.5",
 ]
 
